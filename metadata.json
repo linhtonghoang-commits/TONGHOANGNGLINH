@@ -1,0 +1,6 @@
+{
+  "name": "Tôi và Các Bạn — Thế giới Văn học 3D",
+  "description": "Không gian học tập tương tác 3D môn Ngữ văn 6, Bài 1: Tôi và Các Bạn (Bộ Chân trời sáng tạo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
